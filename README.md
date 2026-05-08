@@ -6,7 +6,7 @@ Una guía para usar Latex
 
 ---
 
-## 📚 Tabla de Contenidos
+Indice
 
 1. [¿Qué es LaTeX?](#-qué-es-latex)
 2. [Instalación](#-instalación)
@@ -20,26 +20,24 @@ Una guía para usar Latex
 10. [Paquetes útiles](#-paquetes-útiles)
 11. [Recursos adicionales](#-recursos-adicionales)
 
----
-
-## 🔎 ¿Qué es LaTeX?
+¿Qué es LaTeX?
 
 LaTeX es un sistema de composición tipográfica de alta calidad, especialmente popular en el ámbito académico, científico y técnico. A diferencia de procesadores como Word, en LaTeX el autor escribe texto plano con comandos de marcado y el sistema se encarga del diseño final.
 
-**¿Por qué usar LaTeX?**
+¿Por qué deberias usar LaTeX?
 
-- ✅ Tipografía profesional y consistente
-- ✅ Manejo excelente de fórmulas matemáticas
-- ✅ Gestión automática de referencias, índices y numeración
-- ✅ Ideal para documentos largos: tesis, artículos, libros
+Latex cuenta con: 
 
----
+Tipografía profesional y consistente
+Manejo excelente de fórmulas matemáticas
+Gestión automática de referencias, índices y numeración
+Ideal para documentos largos: tesis, artículos, libros
 
-## 💻 Instalación
+ Instalación
 
-### Opción 1 — Online *(recomendada para principiantes)*
+ Opción 1 — Online *(recomendada para principiantes)*
 
-Usá **[Overleaf](https://www.overleaf.com)** — no requiere instalar nada, funciona directo desde el navegador.
+Abre **[Overleaf](https://www.overleaf.com)** — no requiere instalar nada, funciona directo desde el navegador.
 
 ### Opción 2 — Local
 
@@ -51,9 +49,7 @@ Usá **[Overleaf](https://www.overleaf.com)** — no requiere instalar nada, fun
 
 **Editores recomendados:** [TeXstudio](https://www.texstudio.org/) o VS Code con la extensión [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop).
 
----
-
-## 🏗️ Estructura de un documento
+Estructura de un documento
 
 Todo documento LaTeX sigue esta estructura básica:
 
@@ -80,7 +76,7 @@ Hola, este es mi primer documento en \LaTeX.
 \end{document}
 ```
 
-### Clases de documento más usadas
+Clases de documento más usadas
 
 | Clase | Uso típico |
 |---|---|
@@ -89,9 +85,8 @@ Hola, este es mi primer documento en \LaTeX.
 | `book` | Libros |
 | `beamer` | Presentaciones con diapositivas |
 
----
 
-## ✏️ Formato de texto
+ Formato de texto
 
 ```latex
 \textbf{Negrita}
@@ -112,7 +107,7 @@ Hola, este es mi primer documento en \LaTeX.
 
 ---
 
-## 📋 Listas
+ Listas
 
 ```latex
 % Lista no ordenada
@@ -138,7 +133,7 @@ Hola, este es mi primer documento en \LaTeX.
 
 ---
 
-## ➗ Matemáticas
+ Matemáticas
 
 LaTeX es especialmente potente para escribir fórmulas matemáticas.
 
@@ -179,7 +174,7 @@ El teorema de Pitágoras establece que $a^2 + b^2 = c^2$.
 
 ---
 
-## 📊 Tablas
+Tablas
 
 ```latex
 \begin{table}[h]
@@ -198,7 +193,7 @@ El teorema de Pitágoras establece que $a^2 + b^2 = c^2$.
 \end{table}
 ```
 
-**Especificadores de columna:**
+Especificadores de columna:
 
 | Símbolo | Significado |
 |---|---|
@@ -209,7 +204,7 @@ El teorema de Pitágoras establece que $a^2 + b^2 = c^2$.
 
 ---
 
-## 🖼️ Figuras e imágenes
+ Figuras e imágenes
 
 ```latex
 % En el preámbulo:
@@ -230,11 +225,11 @@ Para referenciar la figura en el texto:
 Como se puede observar en la Figura \ref{fig:mi-imagen}, ...
 ```
 
-> 💡 La imagen debe estar en la misma carpeta que el archivo `.tex` o indicar la ruta relativa.
+La imagen debe estar en la misma carpeta que el archivo `.tex` o indicar la ruta relativa.
 
----
 
-## 📖 Referencias y bibliografía
+
+ Referencias y bibliografía
 
 ```latex
 % En el texto, citar así:
@@ -261,42 +256,4 @@ Contenido del archivo `referencias.bib`:
   year    = {1986},
   journal = {User's Guide and Reference Manual}
 }
-```
-
----
-
-## 📦 Paquetes útiles
-
-| Paquete | Descripción |
-|---|---|
-| `amsmath` | Fórmulas matemáticas avanzadas |
-| `graphicx` | Insertar y escalar imágenes |
-| `babel` | Soporte multilingüe |
-| `geometry` | Configurar márgenes de página |
-| `hyperref` | Links clicables en el PDF |
-| `listings` | Resaltado de código fuente |
-| `xcolor` | Colores en texto y elementos |
-| `tikz` | Diagramas y gráficos vectoriales |
-| `booktabs` | Tablas con estilo profesional |
-| `fancyhdr` | Encabezados y pies de página personalizados |
-| `caption` | Personalizar pies de figura/tabla |
-| `subcaption` | Subfiguras dentro de una figura |
-
----
-
-## 🌐 Recursos adicionales
-
-| Recurso | Descripción |
-|---|---|
-| [Overleaf Docs](https://www.overleaf.com/learn) | La referencia online más completa |
-| [The Not So Short Intro to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) | Guía clásica gratuita en PDF |
-| [LaTeX Wikibook](https://en.wikibooks.org/wiki/LaTeX) | Wiki colaborativa muy completa |
-| [Detexify](https://detexify.kirelabs.org/) | Dibujá un símbolo → te da el comando |
-| [LaTeX Stack Exchange](https://tex.stackexchange.com/) | Comunidad de preguntas y respuestas |
-
----
-
-<div align="center">
-  <sub>Guía creada con fines académicos · ¡Las contribuciones son bienvenidas! 🙌</sub>
-</div>
 ```
