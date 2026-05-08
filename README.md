@@ -1,4 +1,4 @@
-# Gu-a-para-usar-Latex-
+# guia_para_latex-
 Una guía para usar Latex 
 # 📄 Guía de LaTeX
 
